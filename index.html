@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello Kitty 待办事项</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="kitty-header">
+                <div class="kitty-face">
+                    <div class="kitty-ear left"></div>
+                    <div class="kitty-ear right"></div>
+                    <div class="kitty-face-circle">
+                        <div class="kitty-eye left-eye"></div>
+                        <div class="kitty-eye right-eye"></div>
+                        <div class="kitty-nose"></div>
+                        <div class="kitty-mouth"></div>
+                    </div>
+                </div>
+                <h1>Hello Kitty 待办事项111</h1>
+            </div>
+        </header>
+
+        <div class="todo-container">
+            <div class="input-section">
+                <input type="text" id="todoInput" placeholder="添加新的待办事项..." class="todo-input">
+                <button id="addBtn" class="add-btn">添加</button>
+            </div>
+
+            <div class="filter-section">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="active">待完成</button>
+                <button class="filter-btn" data-filter="completed">已完成</button>
+            </div>
+
+            <ul id="todoList" class="todo-list"></ul>
+
+            <div class="stats">
+                <span id="todoCount">0 个待办事项</span>
+                <button id="clearCompleted" class="clear-btn">清除已完成</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
